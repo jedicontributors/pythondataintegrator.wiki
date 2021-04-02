@@ -1,0 +1,1 @@
+# After all installation, you can run application with "python startup.py" also you can run test scenarios
