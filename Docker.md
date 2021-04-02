@@ -1,0 +1,1 @@
+# You can run application on docker container with "docker-compose up" command
